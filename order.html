@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order a grave marker | Grave Markers</title>
+<meta name="description" content="Order a custom grave marker. Fill in the form and we'll send you a design to approve before you pay.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#141310">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141310;--card:#1c1b17;--line:#3b382f;--ink:#f3f0e9;--soft:#b3ae9f;--gold:#b88f43;--goldt:#d3ab60;--bad:#f0a08c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:28px 20px 64px}
+.logo{display:block;width:172px;margin:0 0 36px}
+h1{font:800 34px/1.1 Archivo,'Arial Black',sans-serif;font-stretch:125%;margin:0 0 12px;text-wrap:balance}
+h2{font:800 20px/1.2 Archivo,'Arial Black',sans-serif;font-stretch:125%;margin:0 0 18px}
+a{color:var(--goldt)}.home{display:inline-block}p{margin:0 0 12px}.soft{color:var(--soft)}
+section{border-top:1px solid var(--line);padding:30px 0 10px;margin-top:28px}
+fieldset{border:0;padding:0;margin:0}legend{padding:0}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+.types label{display:block;position:relative;border:1px solid var(--line);background:var(--card);border-radius:2px;padding:16px;cursor:pointer}
+.types input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.types b{display:block;font-weight:600}.types span{color:var(--soft)}
+.types label:has(:checked){border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.types label:has(:checked) span{color:var(--goldt)}
+.types label:has(:focus-visible){outline:3px solid var(--goldt);outline-offset:3px}
+.f{margin-bottom:20px}.f label{display:block;font-weight:500;margin-bottom:6px}
+.hint{color:var(--soft);font-size:15px;margin:6px 0 0}
+.f input,.f textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid #6b6656;border-radius:2px;padding:13px 14px;min-height:50px}
+.f textarea{min-height:84px;resize:vertical;display:block}
+.f input::placeholder,.f textarea::placeholder{color:#969080}
+:is(input,textarea,button,a):focus-visible{outline:3px solid var(--goldt);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{color:var(--bad);font-size:15px;margin:6px 0 0}
+[aria-invalid=true]{border-color:var(--bad)!important}
+.f input[type=file]{padding:10px}
+input::file-selector-button{font:600 15px Inter,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:8px 12px;margin-right:12px}
+dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;padding:9px 0;color:var(--soft)}
+dd{margin:0;font-variant-numeric:tabular-nums}
+dl .t{border-top:1px solid var(--line);color:var(--ink);font-weight:600;font-size:21px;margin-top:4px;padding-top:14px}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font:600 18px/1.3 Inter,sans-serif;background:var(--gold);color:#141310;border:0;border-radius:2px;padding:17px;cursor:pointer}
+.btn:hover{background:var(--goldt)}.btn[disabled]{opacity:.65;cursor:default}
+.small{font-size:15px;color:var(--soft);margin-top:14px}
+.hp{position:absolute;left:-9999px}
+#formerr{margin:0 0 14px}
+.ref{font:800 clamp(44px,14vw,72px)/1 Archivo,'Arial Black',sans-serif;font-stretch:125%;color:var(--goldt);margin:20px 0 26px}
+#page:focus{outline:0}
+#design{display:block;max-width:100%;max-height:70vh;border-radius:2px;margin:0 auto 24px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid #6b6656;margin-top:12px}.btn.alt:hover{background:var(--card)}
+#changebox{margin-top:22px}#changebox .btn{margin-top:12px}
+#bank dd{color:var(--ink);font-weight:600;text-align:right;user-select:all}
+@media(max-width:380px){.two{grid-template-columns:1fr;gap:0}h1{font-size:29px}}
+</style>
+</head>
+<body>
+<main>
+<a class="home" href="./" aria-label="Grave Markers home"><svg class="logo" viewBox="125 98 165 102" role="img" aria-label="Grave Markers"><path fill="none" stroke="#b88f43" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.33" d="M159.31,105.6h-20.76c-4.1,0-6.15,2.05-6.15,6.15v49.97c0,4.61,2.31,6.92,6.92,6.92h17.68c4.61,0,6.92-2.31,6.92-6.92v-27.68h-13.84"/><path fill="#b88f43" d="M145.85,168.26h4.61l-2.31,26.14-2.31-26.14Z"/><g fill="#f3f0e9" font-family="Archivo,'Arial Black',sans-serif" font-weight="800" style="font-stretch:125%"><text x="170" y="143" font-size="25" textLength="84" lengthAdjust="spacingAndGlyphs">RAVE</text><text x="170" y="165" font-size="14" textLength="102">MARKERS</text></g></svg></a>
+
+<form id="form" novalidate>
+<h1>Pre-order a grave marker</h1>
+<p class="soft">Tell us what goes on it. We'll send you a design to approve before you pay. Deliveries start from 1 March 2027.</p>
+<p class="soft">Would you rather chat? <a href="https://wa.me/27692705386?text=Hi%2C%20I%27d%20like%20to%20order%20a%20grave%20marker." target="_blank" rel="noopener">Order on WhatsApp</a></p>
+
+<section>
+<fieldset><legend><h2>The marker</h2></legend>
+<div class="types">
+<label><input type="radio" name="type" value="words" checked><b>Words only</b><span id="pw">R650</span></label>
+<label><input type="radio" name="type" value="photo"><b>Words and photo</b><span id="pp">R950</span></label>
+</div></fieldset>
+<div class="f"><label for="name">Name on the marker</label><input id="name" maxlength="80" autocomplete="off" autocapitalize="words" required><p class="hint">Please check the spelling. We engrave it exactly like this.</p></div>
+<div class="two">
+<div class="f"><label for="born">Born</label><input id="born" maxlength="40" autocomplete="off" placeholder="4 March 1951"></div>
+<div class="f"><label for="passed">Passed away</label><input id="passed" maxlength="40" autocomplete="off" placeholder="12 June 2026"></div>
+</div>
+<div class="f"><label for="words">Words to add (optional)</label><textarea id="words" maxlength="120" placeholder="Rest in peace, Mama"></textarea><p class="hint">One short line reads best.</p></div>
+<div class="f" id="photobox" hidden><label for="photo">Photo</label><input id="photo" type="file" accept="image/*"><p class="hint">Choose a clear photo of their face. You can also send it later on WhatsApp.</p></div>
+</section>
+
+<section>
+<h2>Your details</h2>
+<div class="f"><label for="customer">Your name and surname</label><input id="customer" maxlength="80" autocomplete="name" required></div>
+<div class="f"><label for="phone">Your WhatsApp number</label><input id="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="082 123 4567" required></div>
+<div class="f"><label for="email">Email (optional)</label><input id="email" type="email" maxlength="120" autocomplete="email"><p class="hint">We'll email you when your design is ready.</p></div>
+<div class="f"><label for="area">Your town or suburb</label><input id="area" maxlength="120" autocomplete="off" placeholder="Jabulani, Soweto" required><p class="hint">We'll send your marker to a collection point near you.</p></div>
+<div class="hp" aria-hidden="true"><label>Website<input id="website" tabindex="-1" autocomplete="off"></label></div>
+</section>
+
+<section>
+<h2>Your total</h2>
+<dl><div><dt>Marker</dt><dd id="m"></dd></div><div><dt>Delivery</dt><dd id="d"></dd></div><div class="t"><dt>Total</dt><dd id="t"></dd></div></dl>
+<p class="err" id="formerr" role="alert" hidden></p>
+<button class="btn" id="go">Send my pre-order</button>
+<p class="small">You don't pay anything now. We only use your details to make and deliver your marker, and we never sell them. They're kept in our private Google account. To see or delete them, message us on WhatsApp.</p>
+</section>
+</form>
+
+<div id="page" tabindex="-1" hidden>
+<h1 id="pt"></h1>
+<p class="soft" id="ps"></p>
+<div class="ref" id="ref"></div>
+<img id="design" alt="Your marker design" hidden>
+<dl id="bank" hidden></dl>
+<p class="err" id="pageerr" role="alert" hidden></p>
+<div id="approve" hidden>
+<button class="btn" id="yes">Approve this design</button>
+<button class="btn alt" id="no">Ask for a change</button>
+<div class="f" id="changebox" hidden><label for="note">What should we change?</label><textarea id="note" maxlength="400"></textarea><button class="btn" id="sendnote">Send my change</button></div>
+</div>
+<a class="btn" id="wa" href="#" hidden></a>
+<p class="small" id="keep"></p>
+</div>
+<p id="load" class="soft" hidden>Opening your order…</p>
+</main>
+<script>
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwjYMS6GsxfediUX2vvqBZZ1FT26ler3HwQ4iRt_bg4VGOSDlZ1nT6XS_2--7qU-rlO/exec';
+const WA = '27692705386';
+let prices = {words:650, photo:950, delivery:150};
+const $ = id => document.getElementById(id);
+const R = n => 'R' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+const type = () => document.querySelector('[name=type]:checked').value;
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+let id = newId();
+function show(){
+  $('pw').textContent = R(prices.words); $('pp').textContent = R(prices.photo);
+  const p = prices[type()];
+  $('m').textContent = R(p); $('d').textContent = R(prices.delivery); $('t').textContent = R(p + prices.delivery);
+  $('photobox').hidden = type() !== 'photo';
+}
+document.querySelectorAll('[name=type]').forEach(e => e.addEventListener('change', show));
+show();
+if (ENDPOINT && top !== self) document.documentElement.hidden = true; // never run inside someone else's page
+fetch(ENDPOINT).then(r => r.json()).then(j => { if (j.ok) { prices = j.prices; show(); } }).catch(() => {});
+
+function okPhone(s){ const d = s.replace(/[^\d+]/g, '').replace(/^00/, '+').replace(/^\+?270(\d{9})$/, '27$1'); return /^0\d{9}$/.test(d) || /^\+?27\d{9}$/.test(d) || /^\+[1-9]\d{7,14}$/.test(d); }
+function mark(el, msg){
+  let e = $(el.id + '-e');
+  if (!msg) { if (e) e.remove(); el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); return; }
+  if (!e) { e = document.createElement('p'); e.className = 'err'; e.id = el.id + '-e'; el.after(e); }
+  e.textContent = msg; el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', e.id);
+}
+const need = {name:'Please fill in the name for the marker.', customer:'Please fill in your name.', phone:'Please check this number. It should look like 082 123 4567.', area:'Please fill in your town or suburb.'};
+const good = k => k === 'phone' ? okPhone($(k).value) : $(k).value.trim() !== '';
+Object.keys(need).forEach(k => $(k).addEventListener('input', () => { if ($(k).hasAttribute('aria-invalid') && good(k)) mark($(k)); }));
+
+async function shrink(file){
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise((y, n) => { const i = new Image(); i.onload = () => y(i); i.onerror = n; i.src = url; });
+    const s = Math.min(1, 2600 / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', .9);
+  } finally { URL.revokeObjectURL(url); }
+}
+function fail(msg){ $('formerr').textContent = msg; $('formerr').hidden = false; $('go').disabled = false; $('go').textContent = 'Send my pre-order'; }
+
+$('form').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  $('formerr').hidden = true;
+  let first;
+  Object.keys(need).forEach(k => { const ok = good(k); mark($(k), ok ? '' : need[k]); if (!ok && !first) first = $(k); });
+  const em = $('email').value.trim(), okEm = !em || /^[^\s@,;<>"]+@[^\s@,;<>"]+\.[a-z]{2,}$/i.test(em);
+  mark($('email'), okEm ? '' : 'Please check your email address, or leave it blank.'); if (!okEm && !first) first = $('email');
+  if (first) { first.focus(); return; }
+  $('go').disabled = true; $('go').textContent = 'Sending your order…';
+  const d = {id, type:type(), website:$('website').value};
+  ['name','born','passed','words','customer','phone','email','area'].forEach(k => d[k] = $(k).value.trim());
+  const file = $('photo').files[0];
+  if (d.type === 'photo' && file) { try { d.photo = await shrink(file); } catch (e) { /* they can send it on WhatsApp */ } }
+  try {
+    const j = await send(d);
+    if (!j.ok) return fail(j.error === 'phone' ? need.phone : j.error === 'email' ? 'Please check your email address.' : 'Your order didn\'t go through. Please try again, or message us on WhatsApp: 069 270 5386.');
+    id = newId();
+    const name = d.name, noPhoto = !!j.needPhoto; try { sessionStorage.removeItem('gm'); } catch (e) {}
+    if (ENDPOINT) { try { history.replaceState(null, '', '#' + j.key); } catch (e) {} key = j.key; }
+    draw({ref:j.ref, status:'New', name, needPhoto:noPhoto, fresh:true});
+  } catch (e) { fail('We couldn\'t reach our order system. Please check your signal and try again. Your details are still here.'); }
+});
+
+// ---- The customer's own order page ----
+let key = (location.hash.match(/^#([0-9a-f-]{36})$/) || ['', ''])[1], cur = {};
+addEventListener('hashchange', () => location.reload());
+// Keep what they typed if the phone reloads the page (for example while choosing a photo)
+const FIELDS = ['name','born','passed','words','customer','phone','email','area'];
+$('form').addEventListener('input', () => { try { sessionStorage.setItem('gm', JSON.stringify({id, type:type(), v:FIELDS.map(k => $(k).value)})); } catch (e) {} });
+try { const s = JSON.parse(sessionStorage.getItem('gm')); if (s) { id = s.id; FIELDS.forEach((k, i) => $(k).value = s.v[i] || ''); document.querySelector('[name=type][value=' + s.type + ']').checked = true; show(); } } catch (e) {}
+async function send(d){
+  for (let i = 0; ; i++) { // if many people order at once, wait a moment and try again by itself
+    const j = await (await fetch(ENDPOINT, {method:'POST', body:JSON.stringify(d)})).json(); // plain text, so no preflight
+    if (j.error !== 'busy' || i === 2) return j;
+    await new Promise(r => setTimeout(r, 2000 + Math.random() * 3000));
+  }
+}
+const TEXT = {
+  'New': ['We have your order', 'This is your reference. We\'ll send you a design to check, and you only pay once you\'re happy with it.'],
+  'Design sent': ['Your design is ready', 'Please check every name and date. We engrave it exactly as you see it here.'],
+  'Changes asked': ['We\'re changing your design', 'You\'ll see the new one on this page when it\'s ready.'],
+  'Ready to pay': ['You can pay now', 'Pay by EFT, and type only this as your reference.'],
+  'Paid': ['We have your payment', 'Thank you. We\'re making your marker and will tell you when it\'s on its way.'],
+  'Sent': ['Your marker is on its way', 'You\'ll get an SMS when it\'s ready to collect.'],
+  'Delivered': ['Your marker has been delivered', 'Thank you for trusting us with it.'],
+  'Cancelled': ['This order was cancelled', 'If that\'s a mistake, please message us on WhatsApp.']
+};
+function draw(j){
+  cur = {...j, design: j.design || (cur.designId === j.designId ? cur.design : '')};
+  const lost = j.status === 'Design sent' && !cur.design;
+  const [h, s] = lost ? ['Your design is ready', 'We can\'t show it right now. Please refresh this page, or message us on WhatsApp.'] : TEXT[j.status] || TEXT.New, pay = j.status === 'Ready to pay', part = pay && j.paid > 0;
+  $('pt').textContent = h;
+  $('ps').textContent = s;
+  $('ref').textContent = j.ref;
+  const showD = (j.status === 'Design sent' || pay) && cur.design;
+  $('design').hidden = !showD; if (showD) $('design').src = cur.design;
+  $('bank').hidden = !pay; $('bank').textContent = '';
+  if (pay) {
+    const line = (a, b, t) => { const w = document.createElement('div'), x = document.createElement('dt'), y = document.createElement('dd'); x.textContent = a; y.textContent = b; if (t) w.className = 't'; w.append(x, y); $('bank').append(w); };
+    (j.bank || []).forEach(x => line(x[0], x[1])); line('Reference', j.ref);
+    if (part) line('Paid so far', R(j.paid));
+    line(part ? 'Still to pay' : 'Total to pay', R(j.total - (j.paid || 0)), true);
+  }
+  $('approve').hidden = !(j.status === 'Design sent' && cur.design);
+  $('changebox').hidden = true; $('note').value = ''; $('no').hidden = false; $('pageerr').hidden = true;
+  busy(false);
+  // Every state has one clear way to reach us
+  const msg = j.status === 'New' ? 'Hi, my order is ' + j.ref + '. The marker is for ' + j.name + '.' : 'Hi, I have a question about my order ' + j.ref + '.';
+  $('wa').hidden = j.status === 'Design sent' && !!cur.design;
+  $('wa').className = 'btn' + (j.status === 'New' || (pay && !j.bank) ? '' : ' alt');
+  $('wa').textContent = j.status === 'New' ? (j.needPhoto ? 'Send us the photo on WhatsApp' : 'Tell us on WhatsApp') : pay && !j.bank ? 'Get the payment details on WhatsApp' : 'Message us on WhatsApp';
+  $('wa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(pay && !j.bank ? 'Hi, I\'m ready to pay for my order ' + j.ref + '. Please send me the payment details.' : msg + (j.status === 'New' && key ? '\n\nMy order page: ' + location.href.split('#')[0] + '#' + key : ''));
+  $('keep').textContent = j.status === 'New' ? 'Keep this page. Your design and payment details will show here.' : '';
+  $('form').hidden = true; $('load').hidden = true; $('page').hidden = false;
+  scrollTo(0, 0); $('page').focus({preventScroll:true});
+}
+function busy(b){ ['yes','no','sendnote'].forEach(k => $(k).disabled = b); }
+async function answer(d){
+  busy(true); $('pageerr').hidden = true;
+  try { const j = await send({...d, key, designId:cur.designId}); if (!j.ok) throw 0; draw(j); }
+  catch (e) { busy(false); $('pageerr').textContent = 'That didn\'t go through. Please check your signal and try again.'; $('pageerr').hidden = false; }
+}
+$('yes').onclick = () => answer({action:'approve'});
+$('no').onclick = () => { $('changebox').hidden = false; $('no').hidden = true; $('note').focus(); };
+$('sendnote').onclick = () => { const n = $('note').value.trim(); mark($('note'), n ? '' : 'Please tell us what to change.'); if (n) answer({action:'change', note:n}); };
+async function open_(){
+  $('form').hidden = true; $('load').hidden = false;
+  try {
+    const j = await send({action:'view', key});
+    if (j.ok) return draw(j);
+    $('load').textContent = j.error === 'notfound' ? 'We couldn\'t find this order. Please open the link we sent you again, or message us on WhatsApp: 069 270 5386.' : 'We couldn\'t open your order just now. Please try again in a minute.';
+  } catch (e) { $('load').textContent = 'We couldn\'t open your order. Please check your signal and refresh the page.'; }
+}
+
+if (key && ENDPOINT) open_();
+</script>
+</body>
+</html>
